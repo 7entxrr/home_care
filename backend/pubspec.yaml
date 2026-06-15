@@ -1,0 +1,15 @@
+name: home_care_backend
+description: Minimal API that saves Truecaller login data to PostgreSQL.
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  shelf: ^1.4.2
+  shelf_router: ^1.1.4
+  postgres: ^3.4.0
+
+dev_dependencies:
+  lints: ^4.0.0
